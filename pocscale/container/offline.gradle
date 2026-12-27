@@ -1,0 +1,2 @@
+// containers have no network: Gradle uses its cache (as --offline)
+gradle.startParameter.offline = true
